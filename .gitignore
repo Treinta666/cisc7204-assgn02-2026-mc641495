@@ -1,0 +1,16 @@
+**/*screenshot*/
+**/*Screenshot*/
+**/*SCREENSHOT*/
+.venv/
+**/.venv/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.git/
+**/Screenshots/
+**/Screenshot/
+Screenshots_Index.csv
+Screenshots_README.md
+.venv/
+**/.venv/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
